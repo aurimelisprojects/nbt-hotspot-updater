@@ -6,36 +6,6 @@ There is no laptop, cable or USB stick, and no app or browser page on the phone.
 
 <img width="400" alt="The list offers a newer version" src="img/choose.png"> <img width="400" alt="Downloading the new version, 24 %" src="img/installing.png">
 
-*Two pictures from the car.*
-
-## To valinet and ghreyy59
-
-Hi [valinet](https://github.com/valinet) and [ghreyy59](https://github.com/ghreyy59),
-
-This comes from the [nbt-wireless](https://github.com/aurimelisprojects/nbt-wireless) project. An email was sent to valinet before it was made public, but it may not have reached him, so this is written here, to both of you.
-
-First of all: big fan here. Without your work, nbt-wireless wouldn't exist. nbt-aacp is in daily use here, and it's great to see how far it has come.
-
-Because nbt-wireless was built on nbt-aacp, it took about three hours to get wireless CarPlay onto the car's screen for the first time. Wireless Android Auto took a lunch break. Both were done with Claude, on the €20 plan.
-
-That's why there's no point in doing the same work twice. **Let's work together and merge the projects.** It would make for happier users: one project to install, and one place to ask for help. And nbt-wireless would be back on the right path: valinet/nbt-aacp.
-
-You already have wireless, so the main thing nbt-wireless can bring is the updater on this page. It's a working prototype.
-
-Help with the marketing is on offer too, so that more NBT owners hear about the merged project. In 16 days, videos about nbt-wireless have had more than 300,000 views on social networks, and people all over the world saw them. In 6 days, it has been downloaded more than 2,500 times from GitHub. Your numbers went up even more: in 12 days, the release that nbt-wireless runs on has been downloaded more than 7,700 times.
-
-By the way, your [Wall of fame](https://github.com/valinet/nbt-aacp#wall-of-fame) has everything except a marketing department. Consider this an application:
-
-> 📣 **Word of mouth** *300,000 views, and a huge community gathered along the way. The whole budget went on a Wi-Fi stick.*
-
-And sorry for any issues from nbt-wireless users that ended up with you.
-
-You're only taking fixes right now, so there's no rush. As soon as you're ready, the code will be shared with you. Let's get in touch and talk.
-
-Happy holidays to you both, to everyone who works on nbt-aacp, and to all its users! 🎄
-
-P.S. 🖕 to MMI boxes and all those aftermarket Android boxes that cost a fortune and still lagged or didn't support something...
-
 ## What the driver does
 
 1. Park, and switch on the phone's hotspot.
