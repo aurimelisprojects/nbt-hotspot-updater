@@ -1,6 +1,6 @@
 # Hotspot updater for nbt-aacp
 
-An idea for [valinet/nbt-aacp](https://github.com/valinet/nbt-aacp), with a working prototype: **the NBT updates itself over the phone's hotspot.**
+An idea for [valinet/nbt-aacp](https://github.com/valinet/nbt-aacp), with a working prototype: **the NBT updates itself over the WIFI or phone's hotspot.**
 
 There is no laptop, cable or USB stick, and no app or browser page on the phone. You do everything on the car's screen with the iDrive knob, and the phone only shares its internet.
 
